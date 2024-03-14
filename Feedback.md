@@ -1,15 +1,15 @@
 ## Feedback opdrachtgever 
-Leuk plaatje 
-Ik zou de tekst bovenaan zetten 
-Contact opnemen ook nog bovenaan 
-Contact opnemen moet nog 
-Filter button werkt nog niet 
-Nog niet responsie 
-Weten dat je kan scrollen 
-Meer info 
-Toegankelijkheid belangrijk 
+Leuk plaatje <br>
+Ik zou de tekst bovenaan zetten <br>
+Contact opnemen ook nog bovenaan <br>
+Contact opnemen moet nog <br>
+Filter button werkt nog niet <br>
+Nog niet responsive <br>
+Weten dat je kan scrollen <br>
+Meer info <br>
+Toegankelijkheid belangrijk <br>
 
-Call to action mooi op de home pagina 
-Filter op buurt? 
+Call to action mooi op de home pagina <br>
+Filter op buurt? <br>
 
-Buurtcampus wordt met hva geassocieerd 
+Buurtcampus wordt met hva geassocieerd <br>
