@@ -6,7 +6,7 @@ Welcome to the server-side-rendering-server-side-website wiki!
 - [Bouwen](https://github.com/EBok1/server-side-rendering-server-side-website/wiki/3.Bouwen)
 - [Integreren](https://github.com/EBok1/server-side-rendering-server-side-website/wiki/4.Integreren)
 - [Testen](https://github.com/EBok1/server-side-rendering-server-side-website/wiki/5.Testen)
-- [Briefing/Debriefing](https://github.com/EBok1/server-side-rendering-server-side-website/wiki/Briefing-debreifing)
+- [Feedback](https://github.com/EBok1/server-side-rendering-server-side-website/wiki/Feedback)
 
 ## Definition of done 
 - [ ] Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
